@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="./dist/">
+<link rel="canonical" href="https://texasshine.github.io/motorear/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://texasshine.github.io/motorear/">
+<meta property="og:title" content="MotorEar | Vehicle noise intake">
+<meta property="og:description" content="Compare real car sounds and share a symptom report with your mechanic.">
+<meta property="og:image" content="https://texasshine.github.io/motorear/dist/motorear-share.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MotorEar. What does your car sound like?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://texasshine.github.io/motorear/dist/motorear-share.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101d28">
+<meta name="description" content="MotorEar helps drivers and service advisors communicate vehicle noise symptoms using real-world sound references.">
+<title>MotorEar | Vehicle noise intake</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="top-inner">
+<a class="brand" href="https://texasshine.github.io/motorear/" id="home" aria-label="MotorEar home"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>motor<span class="brand-accent">ear.</span><small>VEHICLE NOISE INTAKE</small></span></a>
+<button class="quiet nav-btn" id="shop-open">Shop tools <span aria-hidden="true">⚙</span></button>
+</div></header>
+<main id="app" class="shell"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<footer class="footer"><span>MotorEar · Pilot v0.1</span><button class="link" id="sources-open">Audio sources &amp; limitations</button></footer>
+<dialog id="shop-dialog"><div class="dialog-head"><div><p class="eyebrow">MOTOREAR PRO</p><h2>Shop workspace</h2></div><button class="icon-btn" data-close="shop-dialog" aria-label="Close shop tools">×</button></div><div id="shop-content"></div></dialog>
+<dialog id="sources-dialog"><div class="dialog-head"><div><p class="eyebrow">REFERENCE LIBRARY</p><h2>Audio sources</h2></div><button class="icon-btn" data-close="sources-dialog" aria-label="Close sources">×</button></div><div id="sources-content"></div></dialog>
+<script src="catalog.js"></script><script src="app.js"></script>
+</body></html>
+
